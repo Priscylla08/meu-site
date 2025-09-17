@@ -1,0 +1,21 @@
+h1{
+    color: rgb(49, 49, 172);
+}
+img{
+    width:500px;
+    height:500px;
+    border-radius:50%;
+}
+
+#paragrafo1{
+    color: blueviolet;
+}
+#paragrafo2{
+    color: blueviolet;
+}
+#paragrafo3{
+    color: rgb(226, 43, 226);
+}
+#paragrafo4{
+    color: rgb(226, 43, 211);
+}
